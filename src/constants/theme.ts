@@ -1,26 +1,40 @@
-/**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://unistyl.es/), etc.
- */
 
 import '@/global.css';
 
 import { Platform } from 'react-native';
 
 export const Colors = {
-  light: {
-    text: '#000000',
-    background: '#ffffff',
-    backgroundElement: '#F0F0F3',
-    backgroundSelected: '#E0E1E6',
-    textSecondary: '#60646C',
+   light: {
+    text: '#282333',
+    background: '#F7F4FC',
+    backgroundElement: '#FFFFFF',
+    backgroundSelected: '#EDE7FA',
+    textSecondary: '#827B8D',
+
+    primary: '#7553B7',
+    primaryDark: '#5B3A9E',
+    primaryLight: '#A78BFA',
+    primarySoft: '#C4B5FD',
+
+    success: '#45A982',
+    expense: '#DC6B83',
+    border: '#E8E2F0',
   },
   dark: {
-    text: '#ffffff',
-    background: '#000000',
-    backgroundElement: '#212225',
-    backgroundSelected: '#2E3135',
-    textSecondary: '#B0B4BA',
+    text: '#F5F0FC',
+    background: '#191520',
+    backgroundElement: '#25202F',
+    backgroundSelected: '#382C4D',
+    textSecondary: '#B5AABD',
+
+    primary: '#A78BFA',
+    primaryDark: '#C4B5FD',
+    primaryLight: '#B9A3FA',
+    primarySoft: '#7553B7',
+
+    success: '#65C99E',
+    expense: '#F08BA0',
+    border: '#40364D',
   },
 } as const;
 
