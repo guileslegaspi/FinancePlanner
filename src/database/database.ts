@@ -4,17 +4,8 @@ import * as SQLite from 'expo-sqlite';
 
 import * as schema from './schema';
 
-let dbPromise: Promise<ReturnType<typeof drizzle<typeof schema>>> | null = null;
+export const sqlite = SQLite.openDatabaseSync('financeplanner.db');
 
-export async function getDatabase() {
-  if (!dbPromise) {
-    dbPromise = SQLite.openDatabaseAsync('financeplanner.db').then(
-      async (sqlite) => {
-        await sqlite.execAsync('PRAGMA foreign_keys = ON;');
-        return drizzle(sqlite, { schema });
-      }
-    );
-  }
+sqlite.execSync('PRAGMA foreign_keys = ON;');
 
-  return dbPromise;
-}
+export const db = drizzle(sqlite, { schema });
